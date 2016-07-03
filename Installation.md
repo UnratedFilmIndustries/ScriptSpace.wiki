@@ -1,3 +1,3 @@
 In order to use ScriptSpace, you first need to install the GuiLib library. Instructions are given on the [GuiLib Installation](https://github.com/UnratedFilmIndustries/GuiLib/wiki/Installation) page. Note that GuiLib only needs to be installed on the client.
 
-Afterwards, you can continue with downloading the actual ScriptSpace mod from the [official download page](https://quartercode.com/dl/projects/details?projectId=UFI%20ScriptSpace). Then, just drop the downloaded JAR into your `mods/` folder, restart Minecraft and you're read to go!
+Afterwards, you can continue with downloading the actual ScriptSpace mod from the [official download page](https://quartercode.com/dl/projects/details?projectId=UFI%20ScriptSpace). Just drop the downloaded JAR into your `mods/` folder, restart Minecraft, and you're ready to go!
