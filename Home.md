@@ -9,12 +9,12 @@ Moreover, the mod provides easy scripting wrappers for the following mods (if th
 * [Custom NPCs](http://www.kodevelopment.nl/minecraft/customnpcs)
 
 Getting started
----------------
+===============
 
 * [Installation](wiki/Installation)
 
 License
--------
+=======
 
 This project has been forked from: https://github.com/DavidGoldman/MinecraftScripting
 
