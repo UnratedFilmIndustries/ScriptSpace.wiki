@@ -18,4 +18,4 @@ License
 
 This project has been forked from: https://github.com/DavidGoldman/MinecraftScripting
 
-It may be used under the terms of the GNU General Public License (GPL) v3.0. See the LICENSE.md file or https://www.gnu.org/licenses/gpl-3.0.txt for details.
+It may be used under the terms of the GNU General Public License (GPL) v3.0. See the [LICENSE.md](https://github.com/UnratedFilmIndustries/ScriptSpace/blob/master/LICENSE.md) file or https://www.gnu.org/licenses/gpl-3.0.txt for details.
