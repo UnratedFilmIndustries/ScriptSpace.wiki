@@ -11,11 +11,11 @@ Moreover, the mod provides easy scripting wrappers for the following mods (if th
 Getting started
 ===============
 
-* [Installation](wiki/Installation)
+* [Installation](Installation)
 
 License
 =======
 
 This project has been forked from: https://github.com/DavidGoldman/MinecraftScripting
 
-It may be used under the terms of the GNU General Public License (GPL) v3.0. See the [LICENSE.md](https://github.com/UnratedFilmIndustries/ScriptSpace/blob/master/LICENSE.md) file or https://www.gnu.org/licenses/gpl-3.0.txt for details.
+It may be used under the terms of the GNU General Public License (GPL) v3.0. See the [LICENSE.md](../blob/master/LICENSE.md) file or https://www.gnu.org/licenses/gpl-3.0.txt for details.
